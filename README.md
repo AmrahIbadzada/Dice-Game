@@ -90,8 +90,3 @@ Change `100` to make the game shorter or longer.
 ## 📝 Notes and Plans
 
 ---
-
-## Author
-
-**Amrah Ibadzada**
-GitHub: [@AmrahIbadzada](https://github.com/AmrahIbadzada)
